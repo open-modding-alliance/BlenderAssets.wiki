@@ -1,3 +1,3 @@
 - [Guides](Guides)
-- [Tools](/open-modding-alliance/BlenderAssets/wiki/Guides)
+- [Tools](Tools)
 - Example files
