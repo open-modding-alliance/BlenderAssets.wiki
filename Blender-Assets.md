@@ -1,3 +1,4 @@
 - [Guides](Guides)
-- [Tools](Tools-and-add‐ons)
+- [Tools and add-ons](Tools-and-add‐ons)
+- [Scripts]()
 - Example files
